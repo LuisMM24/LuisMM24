@@ -6,7 +6,6 @@ I am a Frontend developer with knowledge on Backend too 🌐, I usually develop 
 
 - 🚀 Currently working at <a href="https://www.mvst.co">MVST</a>
 - 👀 I’m interested in everything related with technology and videogames!
-- 🌱 I’m currently learning about React Native and mobile development world!
 - 📫 You can reach me at luismateo2416@gmail.com or visit my <a href="https://www.linkedin.com/in/luis-molina-mateo/">LinkedIn</a>
 
 <br>
